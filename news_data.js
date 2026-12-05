@@ -1,7 +1,29 @@
 /* 국뽕 뉴스 데이터 — 자동 수집기가 이 파일만 수정한다.
-   갱신일: 2026-12-05
+   갱신일: 2026-12-06
    index.html 의 CSS/함수는 절대 건드리지 말 것. */
 const NEWS = [
+  {cat:"tech", date:"2026-11-16", econ:true, intl:true, country:"미국(주피터파워)", size:"대기업", company:"삼성SDI", wclass:"글로벌수주", world:"중국산 LFP가 장악한 미국 ESS 시장에서 삼성SDI가 텍사스 ESS 기업 주피터파워와 2029~2031년 16GWh, 업계 추산 수조원 규모의 LFP 배터리 장기 공급 계약을 따냈다. 물량은 북미의 비중국계 각형 ESS 배터리 공장인 인디애나 스타플러스에너지에서 만든다.", pride:true,
+   title:"中 텃밭 LFP에서 美 수조원 잭팟…삼성SDI, 주피터파워에 ESS 배터리 16GWh 공급",
+   desc:"삼성SDI가 미주법인(SDIA)을 통해 미국 텍사스의 ESS 개발·운영 기업 주피터파워와 에너지저장장치(ESS)용 LFP 배터리 공급 계약을 맺었다고 11월 16일 밝혔다. 2029년부터 2031년까지 3년간 총 16GWh를 공급하며, 계약 금액은 공개되지 않았지만 업계는 수조원(3조~4조원)으로 추산한다. 배터리는 스텔란티스와 합작한 인디애나주 스타플러스에너지(SPE) 공장에서 생산된다. 회사 측은 양사 누적 공급 계약이 약 27GWh에 이른다고 밝혔다. LFP 배터리는 그동안 값싼 중국산이 시장을 사실상 독식해 왔지만, 미국이 중국산 배터리 규제를 강화하면서 미국 현지에서 생산하는 비중국계 공급처가 귀해졌다. 삼성SDI는 지난해 12월 첫 LFP 수주 이후 미국 ESS 시장에서 연이어 대형 계약을 따내고 있다. 다만 공급 시작은 2029년이고 계약 금액은 추산치다.",
+   src:"MTN 머니투데이방송", url:"https://news.mtn.co.kr/article/2026111614504916408",
+   yt:4, ytnote:"중국이 싹쓸이하던 배터리를 미국이 한국에서 산다 — AI 데이터센터 전력난이 만든 삼성SDI의 수조원 계약",
+   videos:[{t:"삼성SDI, 미국 주피터파워에 ESS용 LFP 배터리 16GWh 공급…업계 추산 3조~4조 원 #Shorts", u:"https://www.youtube.com/shorts/SBkdKc5aXn4"},
+           {t:"삼성SDI, 美 2조원대 수주…LFP 시장 첫 진출 [마켓딥다이브] / 한국경제TV뉴스", u:"https://www.youtube.com/watch?v=ojRE-BeLzx0"},
+           {t:"[기업] 삼성SDI, 미국 기업에 1.5조 ESS 배터리 공급 계약 / YTN", u:"https://www.youtube.com/watch?v=oTot9RF2J8Y"}],
+   related:[{t:"삼성SDI, 주피터파워와 LFP 공급 계약…양사 누적 약 27GWh·수조원 추산 (CEO스코어데일리)", u:"https://www.ceoscoredaily.com/page/view/2026111609363347317"},
+            {t:"Samsung SDI lands LFP battery deal with Jupiter Power (코리아중앙데일리)", u:"https://www.koreajoongangdaily.com/business/samsung-sdi-lands-lfp-battery-deal-withnbspjupiter-power/12974407"}]},
+
+  {cat:"tech", date:"2026-08-14", econ:true, intl:true, country:"미국·유럽·일본·대만·중국 등 9개 국가·지역", size:"스타트업", company:"딥엑스", wclass:"글로벌수주", world:"온디바이스 AI 반도체 스타트업 딥엑스가 NPU 'DX-M1' 양산 1년 만에 미국·유럽·일본·대만 등 9개 국가·지역에서 77건, 1300만달러(약 183억원) 이상의 구매주문을 따냈다.", pride:true,
+   title:"양산 1년 만에 9개국 77건 주문…딥엑스, 국산 AI칩 'DX-M1'으로 글로벌 1300만달러 수주",
+   desc:"AI 반도체 스타트업 딥엑스가 삼성전자 파운드리 5나노 공정으로 만든 온디바이스 AI용 신경망처리장치(NPU) 'DX-M1'의 양산을 시작한 지 약 1년 만에 한국·미국·중국·유럽·대만·일본 등 9개 주요 국가·지역에서 77건의 구매주문을 확보했다고 밝혔다. 주문 총액은 1300만달러(약 183억원) 이상이다. 수주는 2025년 3분기 누적 2건에서 2026년 3월 말 29건, 5월 말 56건, 7월 말 77건으로 빠르게 늘었고, 4~7월 넉 달 동안에만 48건이 몰렸다. 딥엑스는 GPU 대비 전력 소모를 크게 줄인 저전력 NPU를 앞세워 로봇·스마트카메라·산업용 기기 같은 '엣지' 시장을 공략하고 있으며, 글로벌 유통사 에브넷, 대만 에이수스 계열 산업용 PC 기업 에이온(AAEON)과도 양산 협력을 맺었다. 현대차·바이두 등 30여 고객사를 확보했다고도 밝혔다. 수치는 회사 발표 기준이다.",
+   src:"아시아경제", url:"https://core.asiae.co.kr/article/2026081410572995280",
+   yt:4, ytnote:"애플 출신 엔지니어가 만든 '5W짜리 AI칩' — 엔비디아가 못 들어가는 로봇·카메라 속을 한국 칩이 채운다",
+   videos:[{t:"\"데이터센터 없는 AI가 온다\" 300W급 성능 5W로 구현하는 온디바이스 AI혁신 (김녹원 딥엑스 대표)", u:"https://www.youtube.com/watch?v=X47yAfRMqdg"},
+           {t:"대통령도 깜짝 놀란 K-반도체 비밀병기, 딥엑스의 '괴물 NPU' ⎜핵심만 3분", u:"https://www.youtube.com/watch?v=TTpZ4aZVCAk"},
+           {t:"외계인 갈아넣은 반도체 엔비디아보다 나은 이유 / 김녹원 딥엑스 대표 (풀버전)", u:"https://www.youtube.com/watch?v=U5l6oXBWHQk"}],
+   related:[{t:"DeepX Achieves $13 Million in Orders for On-Device AI Chip 'DX-M1' in First Year of Mass Production (아시아경제 영문)", u:"https://view.asiae.co.kr/en/article/2026081410572995280"},
+            {t:"글로벌 수주 이어 공공조달 문 연 딥엑스…국산 NPU '혁신제품' 지정 (벤처스퀘어)", u:"https://www.venturesquare.net/1106753/"}]},
+
   {cat:"tech", date:"2026-10-30", econ:true, intl:true, country:"미국(바이오마린)", size:"대기업", company:"GC녹십자·한미약품", wclass:"글로벌수주", world:"희귀질환 치료제 강자인 미국 바이오마린이 2주마다 정맥주사를 맞아야 하는 파브리병 치료를 피하주사로 바꿀 한국 신약 후보 'LA-GLA'의 세계 개발·상업화 권리를 최대 4억7500만달러(약 6347억원)에 사 갔다.", pride:true,
    title:"미국 희귀질환 강자가 한국 신약을 샀다…GC녹십자·한미, 파브리병 치료제 6347억 기술수출",
    desc:"GC녹십자와 한미약품이 2020년부터 함께 개발해 온 파브리병 치료제 후보물질 'LA-GLA'를 미국 바이오마린에 기술수출했다. 계약 규모는 선급금 7000만달러(약 935억원)에 개발·상업화 단계별 마일스톤 최대 4억500만달러를 더해 총 4억7500만달러(약 6347억원)이고, 두 회사가 선급금을 3500만달러(약 468억원)씩 나눠 받는다. 파브리병은 효소가 부족해 몸에 지방 물질이 쌓이는 희귀 유전질환으로, 지금 쓰는 효소대체요법은 2주마다 병원에서 정맥주사를 맞아야 한다. LA-GLA는 이를 피하주사로 바꿀 수 있는 후보물질로 알려졌다. 바이오마린이 해외 개발과 판매를 맡고 국내 허가·판매는 두 회사가 맡는다. 이 계약으로 올해 국내 제약·바이오 기술수출 총액이 약 20조원을 넘었다는 집계가 나왔다. 다만 마일스톤은 개발·허가 단계를 통과해야 받는 돈이라 전액이 확정된 것은 아니다.",
@@ -21,26 +43,6 @@ const NEWS = [
            {t:"NVIDIA 비상! 국산 AI 칩 성능 폭주 중", u:"https://www.youtube.com/shorts/pksNJPMDzJY"}],
    related:[{t:"스웨덴 AI 데이터센터에 韓 반도체 깔린다…퓨리오사AI, RNGD 공급 (뉴시스)", u:"https://www.newsis.com/view/NISX20260805_0003736804"},
             {t:"\"유럽 데이터센터에 토종 반도체 깔린다\"...퓨리오사AI, 8800장 공급 (머니투데이)", u:"https://www.mt.co.kr/future/2026/08/06/2026080515374468314"}]},
-
-  {cat:"tech", date:"2026-07-02", econ:true, intl:true, country:"미국(글로벌 빅테크)", size:"대기업", company:"HD현대일렉트릭", wclass:"글로벌수주", world:"북미 AI 데이터센터 전력난 속에 글로벌 빅테크가 한국 HD현대일렉트릭과 최대 1조1212억원 규모의 배전·전력기기 장기 공급 기본계약을 맺었다. 지난해 이 회사 연간 매출의 27.5%에 해당하는 단일 계약이다.", pride:true,
-   title:"AI 데이터센터 전기는 한국산으로…HD현대일렉트릭, 美 빅테크와 1.1조 전력기기 계약",
-   desc:"HD현대일렉트릭이 7월 2일 공시를 통해 글로벌 빅테크 기업과 북미 데이터센터용 배전기기·전력기기를 장기 공급하는 최대 1조1212억원 규모의 기본계약을 맺었다고 밝혔다. 배전기기 5539억원, 전력기기 5673억원으로 나뉘며 2028년까지 북미 AI 데이터센터에 공급된다. 지난해 연간 매출의 27.5%에 이르는 규모다. 변압기부터 배전반까지 한 번에 묶어 공급할 수 있는 포트폴리오가 강점으로 꼽혔다. 미국에서는 AI 데이터센터가 늘면서 변압기를 구하지 못해 공사가 밀리는 상황이고, 한국 전력기기 3사의 북미 매출은 모두 1조원을 넘었다. HD현대일렉트릭의 1분기 북미 수주는 전 분기보다 417.7% 늘어난 13억1500만달러였다. 회사는 다른 빅테크 3곳과도 장기 공급을 논의 중이라고 밝혔다. 다만 이번 건은 기본계약이라 실제 발주 금액과 시점은 달라질 수 있다.",
-   src:"헤럴드경제", url:"https://www.heraldk.com/article/2026070118093383304",
-   yt:4, ytnote:"'변압기 없어서 데이터센터를 못 짓는다' — 미국 빅테크가 한국 공장 앞에 줄 선 이유",
-   videos:[{t:"HD현대일렉트릭, 美 빅테크 '대규모 수주 합의'…2030년까지 연계 수주 추진", u:"https://www.youtube.com/watch?v=jX8JZdPQCjs"},
-           {t:"역대급 실적! HD현대일렉트릭 '미국 빅테크' 잡았다", u:"https://www.youtube.com/watch?v=uBG2_kbgGLk"},
-           {t:"[HD현대일렉트릭 주가 전망] 빅테크 1조 원 초대형 계약", u:"https://www.youtube.com/watch?v=iaGiPyWgHvM"}],
-   related:[{t:"K전력기기 잇따르는 '러브콜'..글로벌 빅테크·에너지사들 찾는다 (머니투데이)", u:"https://www.mt.co.kr/industry/2026/07/02/2026070209514038418"},
-            {t:"\"땡큐 아메리카\"… 효성·LS·HD현대 전력기기 3사, 역대급 실적 (디지털데일리)", u:"https://www.ddaily.co.kr/page/view/2026020722251402296"}]},
-
-  {cat:"tech", date:"2026-06-01", econ:true, intl:true, country:"미국·유럽·아시아 완성차", size:"중견", company:"서울반도체", wclass:"세계최초", world:"서울반도체가 세계 최초로 개발했다고 밝힌 고전압(HV) 광반도체가 미국·유럽·아시아의 글로벌 톱 완성차 4곳에서 양산 공급에 들어갔고, 연내 10개 차종으로 늘어난다. S&P Global 등 외신도 이를 보도했다.", pride:true,
-   title:"세계 최초 '고전압 LED', 글로벌 톱 완성차 4곳 차에 들어간다…서울반도체 양산 공급",
-   desc:"안산의 광반도체 전문 중견기업 서울반도체가 세계 최초로 개발한 고전압(HV) 광반도체를 미국·유럽·아시아의 글로벌 톱 완성차 4곳에 양산 공급하기 시작했다고 6월 1일 밝혔다. 기존 차량용 LED는 낮은 전압에 맞춰 회로를 따로 구성해야 했는데, HV 광반도체는 높은 전압을 직접 받아 구동해 부품 수와 회로를 줄일 수 있다. 회사는 2026년 말까지 적용 차종을 10개로 늘린다는 계획이고, S&P Global 오토테크인사이트와 LED인사이드도 양산 소식을 전했다. 증권가는 이 제품을 포함한 자동차용 고부가 LED 비중이 16.5%에서 29.0%로 커질 것으로 본다. 회사는 패키지 없는 LED 'WICOP'으로도 글로벌 상위 10개 브랜드에서 설계 채택을 따냈다. 완성차 4곳의 이름은 공개되지 않았고, 유럽에서 계열사 핵심 특허가 무효 판결을 받은 점은 위험 요인으로 거론된다.",
-   src:"LEDinside", url:"https://www.ledinside.com/node/view/36111",
-   yt:3, ytnote:"자동차 불빛 속 한국 기술 — 안산의 LED 회사가 세계 톱 완성차 4곳을 잡은 방법",
-   videos:[],
-   related:[{t:"Seoul Semiconductor begins mass production of HV opto-semiconductor technology for major automakers (S&P Global)", u:"https://autotechinsight.spglobal.com/news/5288607/seoul-semiconductor-begins-mass-production-of-hv-opto-semiconductor-technology-for-major-automakers"},
-            {t:"Seoul Semiconductor Supplies High-Voltage LED Tech to Four Global Automakers (서울경제)", u:"https://en.sedaily.com/news/2026/06/01/seoul-semiconductor-supplies-high-voltage-led-tech-to-four"}]},
 
   {cat:"tech", date:"2026-05-18", econ:true, intl:true, country:"글로벌 반도체 기업(고객사 비공개)", size:"중견", company:"주성엔지니어링", wclass:"세계최초", world:"1997년 원자층증착(ALD)을 세계 최초로 개발한 주성엔지니어링이 그다음 단계인 원자층박막성장(ALG) 양산 장비를 세계 최초로 만들어 글로벌 반도체 기업에 출하했다.", pride:true,
    title:"ALD 이어 또 세계 최초…주성엔지니어링, 차세대 반도체 'ALG' 장비 글로벌 출하",
