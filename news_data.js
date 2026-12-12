@@ -1,7 +1,26 @@
 /* 국뽕 뉴스 데이터 — 자동 수집기가 이 파일만 수정한다.
-   갱신일: 2026-12-12
+   갱신일: 2026-12-13
    index.html 의 CSS/함수는 절대 건드리지 말 것. */
 const NEWS = [
+  {cat:"tech", date:"2026-12-09", econ:true, intl:true, country:"미주", size:"대기업", company:"한화오션", wclass:"글로벌수주", world:"미주 지역 선주가 LNG운반선 10척, 3조2222억원어치를 한 번에 한국 조선소에 맡겼다 — 한화오션 창사 이래 최대 상선 단일 계약이며, 이틀 뒤 아시아 선주의 4724억원 LNG-FSRU 수주까지 이어졌다.", pride:true,
+   title:"한화오션, 3.2조원 LNG운반선 10척 수주…창사 이래 최대 상선 단일계약",
+   desc:"한화오션이 12월 9일 미주 지역 선주로부터 LNG운반선 10척을 3조2222억원에 수주했다고 공시했다. 상선 단일 계약으로는 창사 이래 최대 금액이다. 선박은 거제사업장에서 건조해 2031년 상반기까지 모두 인도한다. 이틀 뒤인 11일에는 아시아 선주로부터 17만4천㎥급 LNG-FSRU(부유식 저장·재기화 설비) 1척을 4724억원에 수주해, 이틀 새 수주액이 약 3조7천억원에 이르렀다. 이번 계약으로 한화오션은 2년 연속 연간 수주액 100억달러를 넘겼다.",
+   src:"이코노미스트", url:"https://economist.co.kr/article/view/ecn202612090004",
+   yt:4, ytnote:"배 10척에 3조원 — 미국 쪽 선주가 한국 조선소에 '한 번에' 맡긴 이유",
+   videos:[{t:"[여의도튜브] \"미주지역 LNG 물올랐다\" 韓 3조규모 10척 '잭팟' / 머니투데이방송", u:"https://www.youtube.com/watch?v=Ka9thTOy2NM"},
+           {t:"3조원 미국발 LNG선, K-조선 3사 수주전 돌입 예고", u:"https://www.youtube.com/watch?v=gr4QhUG_G94"},
+           {t:"[기업] 한화오션, '무탄소 추진' LNG 운반선 첫 공개 / YTN", u:"https://www.youtube.com/watch?v=3kj02BlF5IM"}],
+   related:[{t:"Hanwha Ocean wins largest single merchant ship contract in its history (코리아중앙데일리)", u:"https://www.koreajoongangdaily.com/business/hanwha-ocean-wins-largest-single-merchant-ship-contract-in-its-history/13014449"},
+            {t:"한화오션, 3.2조원 LNG운반선 10척 수주…역대 최대 상선 단일계약 (서플)", u:"https://supple.kr/news/cmxff8mq1ciskdgw0easq70pl"}]},
+
+  {cat:"tech", date:"2026-11-19", econ:true, intl:true, country:"글로벌", size:"중견", company:"예스티", wclass:"세계최초", world:"한 번에 웨이퍼 125장을 처리하는 고압 어닐링(HPA) 장비를 세계 최초로 글로벌 메모리 기업에 공급했다 — 기존 최대 처리량 75매보다 약 60% 많다.", pride:true,
+   title:"예스티, 세계 최초 125매 고압 어닐링 장비로 독점 시장 뚫었다…파운드리·낸드 이어 D램까지",
+   desc:"반도체 장비 중견기업 예스티가 한 번에 웨이퍼 125장을 처리하는 고압 어닐링(HPA) 장비를 글로벌 반도체 기업에 잇따라 공급하고 있다. HPA는 고압 수소·중수소로 실리콘 산화막 표면 결함을 메우는 장비로, 그동안 HPSP가 사실상 독점해 온 시장이다. 예스티는 2025년 12월 세계 최초로 125매 장비 납품을 확정했고, 2026년 3월 파운드리용 75매, 8월 낸드용 125매 장비를 출하해 양산 검증을 받고 있다. 11월에는 125매 챔버를 단 D램용 장비도 고객사 생산시설에 들였다.",
+   src:"지디넷코리아", url:"https://zdnet.co.kr/view?no=20261119101851",
+   yt:3, ytnote:"독점 장비 시장에 '세계 최초 125매'로 들어간 회사 — 반도체 결함을 고압 수소로 메우는 기술",
+   videos:[], related:[{t:"예스티, 글로벌 메모리 기업에 세계 최초 ‘125매 고압 어닐링 장비(HPA)’ 수주 (이투데이)", u:"https://www.etoday.co.kr/news/view/2535966"},
+                       {t:"'예스티' 52주 신고가 경신, HPA의 DRAM 시장 진입 본격화 전망 (한국경제)", u:"https://www.hankyung.com/article/202606171240L"}]},
+
   {cat:"tech", date:"2026-12-10", econ:true, intl:true, country:"노르웨이", size:"대기업", company:"한화에어로스페이스", wclass:"글로벌수주", world:"2017년부터 K9 자주포를 들여온 노르웨이가 이번엔 727억원 규모의 K9 포탑 시뮬레이터까지 한국에 맡겼다 — 올해 1월 2조8천억원 규모 장거리 정밀화력 사업에 이은 연속 수주다.", pride:true,
    title:"한화에어로, 노르웨이에 727억 규모 K9 포탑 시뮬레이터 공급…후속군수지원 시장 공략",
    desc:"한화에어로스페이스가 12월 9일 킨텍스에서 열린 'K-DEX 2026' 현장에서 노르웨이 국방물자청(NDMA)과 727억원 규모의 K9 자주포 포탑 시뮬레이터 공급 계약을 맺었다. 시뮬레이터는 승무원 교육용 장비로, 실사격에 드는 탄약과 장비 마모를 줄이면서 포병 숙련도를 높이려는 노르웨이군의 요구를 반영했다. 노르웨이는 2017년부터 K9 자주포와 K10 탄약운반장갑차를 도입해 왔고, 2025년 9월 세 번째 계약으로 K9 공급 규모는 총 52문으로 늘었다. 회사는 내년 초를 목표로 시뮬레이터 후속군수지원(CLS) 계약도 추진한다.",
@@ -56,14 +75,6 @@ const NEWS = [
            {t:"적자 끝! 2026년 서울반도체 턴어라운드 핵심 요약", u:"https://www.youtube.com/watch?v=56Z1-Y4arrE"}],
    related:[{t:"Seoul Semiconductor's World-First 'HV Opto-Semiconductor' Powers Up Global Top 4 Automakers (LEDinside)", u:"https://www.ledinside.com/node/view/36111"},
             {t:"Seoul Semiconductor's HV opto-semiconductor supplied to four global OEMs (Just Auto)", u:"https://www.just-auto.com/newsletters/seoul-semiconductors-hv-opto-semiconductor-supplied-to-four-global-oems"}]},
-
-  {cat:"tech", date:"2026-05-20", econ:true, intl:true, country:"미국", size:"대기업", company:"삼성전기", wclass:"글로벌수주", world:"글로벌 대형 기업(언론은 미국 빅테크로 보도)과 AI 반도체용 실리콘 커패시터 1조5570억원어치 공급 계약을 맺었다 — 지난해 매출의 13.8%에 이르는 규모다.", pride:true,
-   title:"삼성전기, AI 반도체 핵심부품 1.5조 수주 쾌거",
-   desc:"삼성전기가 5월 20일 공시로 약 1조5570억원 규모의 실리콘 커패시터 공급 계약을 밝혔다. 상대는 공시상 '글로벌 대형 기업'이며, 계약 기간은 2027년 1월부터 2028년 12월까지 2년이다. 실리콘 커패시터는 일반 적층세라믹콘덴서(MLCC)와 달리 반도체 파운드리 공정으로 만들며, AI 반도체 패키지 안에서 전력을 안정시키는 역할을 한다. 이후 장기공급계약이 이어져 연말 기준 누적 수주가 5조1800억원을 넘었다는 보도도 나왔다.",
-   src:"다음뉴스", url:"https://v.daum.net/v/20260520145417434",
-   yt:3, ytnote:"AI 칩 옆에 붙는 손톱만 한 부품 — 미국 빅테크가 1.5조원어치 예약했다",
-   videos:[], related:[{t:"삼성전기, 5.2조 수주 잭팟에 4.2조 추가 베팅… '엔지니어 CEO' 장덕현의 AI 승부수 (디지털데일리)", u:"https://www.ddaily.co.kr/page/view/2026110415043833157"},
-                       {t:"삼성전기, AI 부품 장기계약 4조원 '육박'⋯내년부터 공급 본격화 (아이뉴스24)", u:"https://www.inews24.com/view/2013273"}]},
 
   {cat:"tech", date:"2026-05-18", econ:true, intl:true, country:"글로벌", size:"중견", company:"주성엔지니어링", wclass:"세계최초", world:"원자가 스스로 결합하며 막을 키우는 ALG 방식의 트랜지스터 풀 인테그레이션 장비를 세계 최초로 글로벌 반도체 기업에 출하했다.", pride:true,
    title:"주성엔지니어링, 세계 최초 'ALG(원자 단위 박막 성장 기술) 장비' 출하",
