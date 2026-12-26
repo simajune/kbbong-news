@@ -1,5 +1,5 @@
 /* 국뽕 뉴스 데이터 — 자동 수집기가 이 파일만 수정한다.
-   갱신일: 2026-12-26
+   갱신일: 2026-12-27
    index.html 의 CSS/함수는 절대 건드리지 말 것. */
 const NEWS = [
   {cat:"tech", date:"2026-02-02", econ:true, intl:true, country:"노르웨이", size:"대기업", company:"한화에어로스페이스", wclass:"글로벌수주", world:"미국 록히드마틴의 하이마스, 유럽 KNDS의 유로-풀스와 경쟁한 노르웨이 장거리 정밀화력 사업에서 천무 16문·유도미사일·종합군수지원을 묶은 9억2200만달러(약 1조3000억원) 풀패키지 계약을 따내, 북유럽 대상 한국 방산 수출 사상 최대 기록을 세웠다.", pride:true,
@@ -23,14 +23,16 @@ const NEWS = [
    related:[{t:"한미약품, 릴리에 바이오신약 기술 수출…1조8000억 규모 (데일리팜)", u:"https://dailypharm.com/user/news/339030"},
             {t:"한미약품, 릴리 기술수출 계약금 1129억 수령 (데일리메디)", u:"https://www.dailymedi.com/news/news_view.php?wr_id=937953"}]},
 
-  {cat:"tech", date:"2026-12-20", econ:true, intl:true, country:"영국", size:"대기업", company:"SK텔레콤·KT·LG유플러스", wclass:"세계1위", world:"영국 통신품질 조사기관 오픈시그널의 2026년 3분기 '글로벌 네트워크 우수성 지수'에서 125개 시장 중 한국이 종합 1위(2위 노르웨이·3위 덴마크, 미국 12위·일본 23위)에 올랐고, 4G·5G 접속 시간 비율 99.7%도 세계 최고였다.", pride:true,
-   title:"한국 이동통신, 오픈시그널 '글로벌 네트워크 우수성' 세계 1위…아시아 유일 톱10",
-   desc:"영국 오픈시그널이 125개 시장을 대상으로 실제 사용자 측정 데이터를 분석한 2026년 3분기 '글로벌 네트워크 우수성 지수'에서 한국이 종합 1위를 차지했다. 평균 다운로드 속도는 340.6Mbps로 직전 분기보다 4.7% 올랐고, 4G·5G 접속 시간 비율은 99.7%로 조사 대상 중 가장 높았다. 고급 스마트폰 환경만 따진 별도 평가에서도 102개 시장 중 1위였다. 다만 영상통화·스트리밍 등 일상 서비스 안정성(ECQ) 지표는 10위에 그쳐 과제로 남았다.",
-   src:"지디넷코리아", url:"https://zdnet.co.kr/view/?no=20261220121050",
-   yt:3, ytnote:"미국 12위·일본 23위 — 125개국 중 한국 통신망이 1등인 이유와 남은 숙제",
-   videos:[],
-   related:[{t:"한국, 오픈시그널 글로벌 네트워크 우수성 지수 종합 1위 (더팩트)", u:"https://news.tf.co.kr/read/ogmeta/2403357.htm"},
-            {t:"한국 통신 속도, 일본 4배·미국 2배…품질 안정성은 10위 (SBS Biz)", u:"https://biz.sbs.co.kr/amp/article/20000353917"}]},
+  {cat:"tech", date:"2026-02-12", econ:true, intl:true, country:"미국", size:"대기업", company:"삼성전자", wclass:"세계최초", world:"SK하이닉스·마이크론보다 먼저 차세대 AI 메모리 HBM4를 세계 최초로 양산 출하했으며, 동작 속도 11.7Gbps로 국제 표준(JEDEC)을 46% 웃돌고 엔비디아 품질 검증도 가장 먼저 통과했다.", pride:true,
+   title:"삼성전자, 세계 최초 HBM4 양산 출하…엔비디아 공급망 진입",
+   desc:"삼성전자가 2월 12일 업계 최고 성능의 6세대 고대역폭메모리 HBM4를 세계 최초로 양산 출하했다. 1c D램과 4나노 파운드리 베이스다이를 적용해 JEDEC 표준을 46% 웃도는 11.7Gbps 속도를 구현했고, I/O 핀이 2048개로 두 배 늘었음에도 저전력 설계로 에너지 효율을 전 세대보다 40% 높였다. 지난해 말부터 고객사 인증을 거쳐 계획보다 앞당겨 출하했으며, 엔비디아 차세대 AI 가속기 '베라 루빈' 탑재가 유력하다.",
+   src:"뉴시스", url:"https://mobile.newsis.com/view/NISX20260212_0003513705",
+   yt:5, ytnote:"'HBM은 하이닉스'라던 판을 뒤집은 날 — 삼성이 세계 최초 HBM4를 먼저 내놓기까지",
+   videos:[{t:"삼성전자, 세계 최초 HBM4 양산 출하...\"업계 최고 성능\" / YTN 사이언스", u:"https://www.youtube.com/watch?v=2QtsNRhllbA"},
+           {t:"삼성전자 HBM4 세계 최초 양산 출하…HBM4 경쟁 본격화 [MBN 뉴스7]", u:"https://www.youtube.com/watch?v=GX5XPYBa28M"},
+           {t:"삼성전자, 세계 첫 HBM4 양산 출하…\"최고 성능\" / 한국경제TV뉴스", u:"https://www.youtube.com/watch?v=cu7a9JxpzU8"}],
+   related:[{t:"삼성, SK하이닉스 제치고 'HBM4' 세계 최초 양산 출하 (디지털데일리)", u:"https://www.ddaily.co.kr/page/view/2026021215141698543"},
+            {t:"삼성전자, 엔비디아에 '세계 최초' HBM4 양산 출하 개시 (머니투데이)", u:"https://www.mt.co.kr/industry/2026/02/12/2026021215150041209"}]},
 
   {cat:"tech", date:"2026-12-02", econ:true, intl:true, size:"중소", company:"저스템", wclass:"세계1위", world:"반도체 웨이퍼 습도제어 장치 1세대 'N2 LPM'으로 일본 제품을 밀어내고 글로벌 점유율 1위를 차지한 데 이어, FOUP 내부 습도를 1% 이하로 낮추는 2세대 기류제어 시스템 'JFS'를 세계 최초로 개발해 2026 세계일류상품에 선정됐다.", pride:true,
    title:"'반도체 습도제어 세계 1위' 저스템 임영진 대표, 벤처창업진흥유공 산업포장…세계 최초 2세대 'JFS'까지",
@@ -118,14 +120,16 @@ const NEWS = [
    related:[{t:"BTS posts $586.3 million in one-year tour revenue… the largest in Billboard history (스포츠경향)", u:"https://sports.khan.co.kr/en/article/202612091359007"},
             {t:"BTS's 2026 Tour Breaks All-Time Record For Highest Year-End Gross (Soompi)", u:"https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history"}]},
 
-  {cat:"culture", date:"2026-05-22", econ:true, intl:true, pride:true,
-   title:"K-뷰티 훨훨…美 제치고 세계 2위 화장품 수출국 등극",
-   desc:"한국 화장품이 지난해 수출 114억달러로 역대 최대를 기록하며 미국(108억달러)을 제치고 프랑스(243억달러)에 이어 세계 2위 화장품 수출국에 올랐다. 화장품 무역흑자도 처음으로 100억달러를 넘었다. 중국 의존에서 벗어나 미국·유럽·중동으로 시장을 넓혔고, 인디 브랜드와 기능성 제품이 성장을 이끌었다. 올해 상반기 화장품 수출도 70억달러로 상반기 기준 역대 최대를 이어갔다.",
-   src:"뉴시스", url:"https://www.newsis.com/view/NISX20260522_0003640574",
-   yt:3, ytnote:"화장품 종주국 프랑스 바로 뒤 — 미국까지 제친 K-뷰티의 숫자들",
-   videos:[],
-   related:[{t:"K-뷰티, 美 제치고 세계 2위 수출국 도약…무역흑자 첫 100억달러 돌파 (SBS Biz)", u:"https://biz.sbs.co.kr/amp/article/20000312118"},
-            {t:"K-Beauty Overtakes US to Become World's No. 2 Cosmetics Exporter (서울경제 영문)", u:"https://en.sedaily.com/news/2026/05/25/k-beauty-overtakes-us-to-become-worlds-no-2-cosmetics"}]},
+  {cat:"sports", date:"2026-12-12", econ:false, intl:true, pride:true,
+   title:"안세영, 전무후무한 2년 연속 시즌 11승…승률 97.3%로 단식 역대 최고 또 경신",
+   desc:"배드민턴 세계 1위 안세영이 2026 시즌 75경기에서 73승 2패, 승률 97.3%를 기록하며 지난해(94.8%)에 이어 단식 선수 역대 최고 승률을 다시 갈아치웠다. 안방 코리아오픈에서 시즌 11번째 우승을 채워 두 시즌 연속 단일 시즌 최다승(11승)을 달성한 첫 선수가 됐고, 한때 57연승을 이어갔다. 12월 항저우 월드투어 파이널 조별리그에서 왕즈이에게 져 단일 시즌 12승 도전은 내년으로 미뤘다.",
+   src:"코리안센터(연합뉴스)", url:"https://www.koreancenter.or.kr/news/articleView.html?idxno=1453083",
+   yt:4, ytnote:"75번 싸워 2번 졌다 — 메시·호날두급 승률로 본 안세영의 2026년",
+   videos:[{t:"75번 붙어서 2번만 졌어요, 안세영의 한 해", u:"https://www.youtube.com/shorts/UuNSEUs19yI"},
+           {t:"\"남자 선수만큼 하고파요\"...압도적 '11승' 안세영이 밝힌 '넥스트 레벨' / 스포츠머그", u:"https://www.youtube.com/watch?v=Sh2ZSpkE_AE"},
+           {t:"\"잘 쌓아왔던 기록들이 한 번에 무너진 느낌\"..57연승 마감에 펑펑 눈물 흘린 안세영 / 스포츠머그", u:"https://www.youtube.com/watch?v=YpzIP8svnVg"}],
+   related:[{t:"'57연승+시즌 11승 대업' 안세영, 올해도 그녀의 천하였다 (OSEN)", u:"https://www.osen.co.kr/article/G1112923454"},
+            {t:"눈앞에서 놓친 단일 시즌 12승·역대 최고 승률 내년에 재도전 (코리안센터)", u:"https://www.koreancenter.or.kr/news/articleView.html?idxno=1453149"}]},
 
   {cat:"sports", date:"2002-06-22", classic:true, econ:false, intl:false, pride:true, title:"2002 한일월드컵, 스페인 꺾고 아시아 최초 4강…'4강 신화'가 시작된 날",
    desc:"2002년 6월 22일 광주에서 열린 한일월드컵 8강전에서 한국이 스페인과 120분 혈투 끝에 승부차기 5-3으로 승리하며 아시아 국가 최초로 월드컵 4강에 올랐다. 이운재의 선방과 홍명보의 마지막 킥이 역사를 만들었고, 전국 거리에는 수백만 명의 붉은 물결이 쏟아졌다. 1954년 첫 출전 이후 48년 만에 본선 첫 승(폴란드전)을 거둔 대회이기도 하다.",
