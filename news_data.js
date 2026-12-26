@@ -1,7 +1,28 @@
 /* 국뽕 뉴스 데이터 — 자동 수집기가 이 파일만 수정한다.
-   갱신일: 2026-12-23
+   갱신일: 2026-12-26
    index.html 의 CSS/함수는 절대 건드리지 말 것. */
 const NEWS = [
+  {cat:"tech", date:"2026-02-02", econ:true, intl:true, country:"노르웨이", size:"대기업", company:"한화에어로스페이스", wclass:"글로벌수주", world:"미국 록히드마틴의 하이마스, 유럽 KNDS의 유로-풀스와 경쟁한 노르웨이 장거리 정밀화력 사업에서 천무 16문·유도미사일·종합군수지원을 묶은 9억2200만달러(약 1조3000억원) 풀패키지 계약을 따내, 북유럽 대상 한국 방산 수출 사상 최대 기록을 세웠다.", pride:true,
+   title:"'하이마스 꺾었다'…한화에어로, 노르웨이에 천무 1.3조원 수출",
+   desc:"한화에어로스페이스가 노르웨이 국방물자청(NDMA)과 다연장로켓 천무 16문, 유도미사일, 종합군수지원을 포함한 약 9억2200만달러(약 1조3000억원) 규모의 '천무 풀패키지' 공급 계약을 맺었다. 미국 록히드마틴 하이마스, KNDS 유로-풀스와 맞붙은 경쟁에서 이겼으며, 노르웨이 공급분은 극저온 설원에서도 운용할 수 있도록 개량한 현지 맞춤형이다. 폴란드에 이은 천무의 유럽 두 번째 진출로, 12월에는 노르웨이 방산기업 남모와 절충교역 산업협력 계약도 이어졌다.",
+   src:"CEO스코어데일리", url:"https://ceoscoredaily.com/page/view/2026020210125836568",
+   yt:5, ytnote:"NATO 국가가 미국 하이마스 대신 한국 천무를 고른 이유 — 극한 추위·납기·사거리 3가지 승부처",
+   videos:[{t:"[🔴속보] 다연장 로켓 '천무', 노르웨이가 1조 3천억원 규모 산다…북유럽 수출 '사상 최대' / 연합뉴스TV", u:"https://www.youtube.com/watch?v=J98gG92LD_4"},
+           {t:"\"하이마스 꺾었다\"… 노르웨이, K-방산 '천무' 최종 낙점｜지금 이 뉴스", u:"https://www.youtube.com/watch?v=cKZ2n1G8S6Y"},
+           {t:"노르웨이 '천무' 1조원대 방산 수출 계약 최종 체결 [이슈PLAY] / JTBC News", u:"https://www.youtube.com/watch?v=5ixywETt0fw"}],
+   related:[{t:"美 록히드마틴 등 제치고 노르웨이 LRPFS 사업 수주 (CEO스코어데일리)", u:"https://ceoscoredaily.com/page/view/2026013011441593568"},
+            {t:"한화에어로, 노르웨이와 1.3조 천무 수출 계약 (스마트투데이)", u:"https://www.smarttoday.co.kr/ko-kr/articles/102629"}]},
+
+  {cat:"tech", date:"2026-06-01", econ:true, intl:true, country:"미국", size:"중견", company:"한미약품", wclass:"글로벌수주", world:"독자 플랫폼 '랩스커버리'로 매일 맞던 단장증후군 치료제를 월 1회 투여로 늘린 GLP-2 신약 소네페글루타이드를 미국 일라이 릴리에 계약금 7500만달러 포함 총 12억6000만달러(약 1조9000억원)에 기술수출하며, 릴리가 한국을 뺀 전 세계 독점 권리를 가져갔다.", pride:true,
+   title:"한미약품, 美 릴리에 '랩스커버리' 신약 기술수출…최대 1.9조 규모 빅딜",
+   desc:"한미약품이 GLP-2 계열 단장증후군 치료 후보물질 소네페글루타이드(HM15912)의 개발·제조·상업화 권리를 일라이 릴리에 넘기는 라이선스 계약을 맺었다. 총 규모는 12억6000만달러(약 1조8973억원)이며, 반환 의무 없는 계약금만 7500만달러(약 1129억원)다. 경쟁 약물인 다케다 테두글루타이드가 매일 주사해야 하는 것과 달리 월 1회 투여를 목표로 한다. 한미가 글로벌 2상을 마치면 릴리가 이후 임상과 상업화를 맡는다.",
+   src:"헤럴드경제", url:"https://www.heraldk.com/article/2026053115180869129",
+   yt:4, ytnote:"매일 맞던 주사를 한 달에 한 번으로 — 세계 1위 제약사 릴리가 한국 기술에 1.9조를 쓴 이유",
+   videos:[{t:"한미, 릴리에 1.9조 기술수출…6년 만에 '빅딜'", u:"https://www.youtube.com/watch?v=FCMaHWXOwoA"},
+           {t:"기술수출 대박난 K-바이오 기업들, 성공 키워드 5가지 공개합니다! (한국과학기자협회 x 이데일리)", u:"https://www.youtube.com/watch?v=mZXXfLts_XE"}],
+   related:[{t:"한미약품, 릴리에 바이오신약 기술 수출…1조8000억 규모 (데일리팜)", u:"https://dailypharm.com/user/news/339030"},
+            {t:"한미약품, 릴리 기술수출 계약금 1129억 수령 (데일리메디)", u:"https://www.dailymedi.com/news/news_view.php?wr_id=937953"}]},
+
   {cat:"tech", date:"2026-12-20", econ:true, intl:true, country:"영국", size:"대기업", company:"SK텔레콤·KT·LG유플러스", wclass:"세계1위", world:"영국 통신품질 조사기관 오픈시그널의 2026년 3분기 '글로벌 네트워크 우수성 지수'에서 125개 시장 중 한국이 종합 1위(2위 노르웨이·3위 덴마크, 미국 12위·일본 23위)에 올랐고, 4G·5G 접속 시간 비율 99.7%도 세계 최고였다.", pride:true,
    title:"한국 이동통신, 오픈시그널 '글로벌 네트워크 우수성' 세계 1위…아시아 유일 톱10",
    desc:"영국 오픈시그널이 125개 시장을 대상으로 실제 사용자 측정 데이터를 분석한 2026년 3분기 '글로벌 네트워크 우수성 지수'에서 한국이 종합 1위를 차지했다. 평균 다운로드 속도는 340.6Mbps로 직전 분기보다 4.7% 올랐고, 4G·5G 접속 시간 비율은 99.7%로 조사 대상 중 가장 높았다. 고급 스마트폰 환경만 따진 별도 평가에서도 102개 시장 중 1위였다. 다만 영상통화·스트리밍 등 일상 서비스 안정성(ECQ) 지표는 10위에 그쳐 과제로 남았다.",
@@ -53,26 +74,6 @@ const NEWS = [
    related:[{t:"Hanwha Ocean wins largest single merchant ship contract in its history (Korea JoongAng Daily)", u:"https://www.koreajoongangdaily.com/business/hanwha-ocean-wins-largest-single-merchant-ship-contract-in-its-history/13014449"},
             {t:"Hanwha Ocean record order of 10 LNG carriers (Marine Insight)", u:"https://www.marineinsight.com/hanwha-ocean-record-order-10-lng-carriers/"}]},
 
-  {cat:"tech", date:"2026-11-25", econ:true, intl:true, country:"일본", size:"스타트업", company:"입셀", wclass:"세계최초", world:"유도만능줄기세포(iPSC)로 만든 연골세포를 주사로 넣는 골관절염 치료제 '뮤콘'은 회사 측 설명으로 세계 최초이며, iPS 종주국 일본의 무역진흥기구(JETRO) 'JEAP 2026' 프로그램에 선정돼 일본 공동개발 파트너를 찾고 있다.", pride:true,
-   title:"\"세계 최초 주사형 iPS 연골 치료제\"…입셀 '뮤콘', 연골 재생 입증 단계 진입",
-   desc:"국내 바이오 스타트업 입셀이 유도만능줄기세포(iPSC)를 연골세포로 분화시켜 3차원 미세펠릿 형태로 무릎에 주사하는 골관절염 치료제 '뮤콘(MIUChon)'의 연골 재생 입증 단계에 들어섰다. 단일 세포로 주입하면 1주일 안에 사라지지만 세포 덩어리 형태로 만들어 체내에 남도록 한 것이 핵심이다. 서울성모병원 연구팀이 환자 투약을 진행했으며, 입셀은 일본 JETRO의 'JEAP 2026'에 선정돼 iPS 연골치료제 일본 공동개발을 추진한다.",
-   src:"아시아경제", url:"https://view.asiae.co.kr/en/article/2026112515251960027",
-   yt:3, ytnote:"iPS 세포 노벨상은 일본이 받았는데 — 주사 한 방 연골 치료제는 한국이 먼저",
-   videos:[{t:"[바이오위클리] 유도만능줄기세포 골 관절염 치료제…입셀 / YTN 사이언스", u:"https://www.youtube.com/watch?v=kSCI4SSG-Uc"}],
-   related:[{t:"韓国の再生医療企業イプセル、JETRO「JEAP 2026」に採択 (PR TIMES)", u:"https://prtimes.jp/main/html/rd/p/000000001.000195830.html"},
-            {t:"임상준비만 3년…입셀, 골관절염 치료제 시장 대안될까 (메디칼타임즈)", u:"https://medicaltimes.com/Main/News/NewsView.html?ID=1160030"}]},
-
-  {cat:"tech", date:"2026-11-17", econ:true, intl:true, size:"대기업", company:"삼성디스플레이·LG디스플레이", wclass:"세계1위", world:"한국디스플레이산업협회 집계로 올해 상반기 세계 OLED 시장에서 한국이 금액 기준 점유율 68.3%, 출하량 기준 50.1%(중국 49.8%)를 기록해 중국에 내줬던 출하량 1위를 되찾았다.", pride:true,
-   title:"韓 OLED, 중국 제치고 출하량 세계 1위 탈환…매출 점유율도 68.3%",
-   desc:"한국디스플레이산업협회의 '디스플레이산업 주요 통계'에 따르면 올해 상반기 한국의 OLED 시장점유율은 금액 기준 68.3%로 전년 동기보다 3.0%포인트 올랐다. 출하량 기준으로도 한국 50.1%, 중국 49.8%로 2024~2025년 중국에 밀렸던 1위를 되찾았다. 중국은 OLED 시장 진입 이후 처음으로 출하량(-9.0%)과 매출(-17.0%)이 동시에 줄었다. 다만 한국 기업 매출도 5.5% 줄어 시장 위축 속 상대적 우위라는 점은 과제로 남는다.",
-   src:"데일리안", url:"https://www.dailian.co.kr/news/view/1715952/",
-   yt:4, ytnote:"LCD는 뺏겼지만 OLED는 지켰다 — 중국 물량공세를 꺾은 한국 디스플레이의 '고부가' 전략",
-   videos:[{t:"중국에 빼앗겼던 OLED 1위, 한국이 다시 되찾은 진짜 이유", u:"https://www.youtube.com/watch?v=YOQrwonsbn8"},
-           {t:"[여의도튜브] OLED 시장서 中 사상첫 고배...고부가가치 韓에 뒤져 / 머니투데이방송", u:"https://www.youtube.com/watch?v=kyjj1SVLemo"},
-           {t:"세계1위 대한민국의 OLED…'초격차'로 C-디스플레이 따돌린다 [MBN 뉴스7]", u:"https://www.youtube.com/watch?v=EoZ9V6UOhss"}],
-   related:[{t:"출하량 점유율 韓 50.1%·中 49.8%…2년 만에 순위 역전 (CEO스코어데일리)", u:"https://ceoscoredaily.com/page/view/2026111717332891808"},
-            {t:"Korea reclaims top spot in OLED shipments (머니투데이 영문)", u:"https://www.mt.co.kr/en/industry/2026/11/17/2026111710303598866"}]},
-
   {cat:"tech", date:"2026-10-26", econ:true, intl:true, country:"프랑스", size:"중소", company:"로보티즈", wclass:"대체불가", world:"젠슨 황 엔비디아 CEO가 무대에서 시연해 3일 만에 1만5000대 추가 주문이 몰린 허깅페이스 자회사 폴렌로보틱스의 '마이크로덕' 로봇은 관절 15개 전부를 한국 로보티즈의 액추에이터로 움직이며, 폴렌은 내년 수요를 100만개 이상으로 보고 로보티즈와 전략적 조달 계약을 맺었다.", pride:true,
    title:"젠슨 황이 띄운 '오리 로봇' 관절은 한국산…로보티즈, 액추에이터 75만개 공급",
    desc:"로보티즈가 허깅페이스 자회사인 프랑스 폴렌로보틱스와 '다이나믹셀-X' 액추에이터 공급 계약을 맺었다. 1차 물량은 XL330 75만개로 마이크로덕 5만대분이며, 공시 금액은 39억7813만원(지난해 매출의 10.22%)이다. 로봇 1대에 액추에이터 15개가 들어간다. 엔비디아 젠슨 황 CEO의 시연 이후 3일 만에 약 1만5000대의 추가 주문이 들어왔고, 폴렌은 내년 액추에이터 수요를 최소 100만개로 전망해 로보티즈의 생산 증설이 과제가 됐다.",
@@ -117,12 +118,14 @@ const NEWS = [
    related:[{t:"BTS posts $586.3 million in one-year tour revenue… the largest in Billboard history (스포츠경향)", u:"https://sports.khan.co.kr/en/article/202612091359007"},
             {t:"BTS's 2026 Tour Breaks All-Time Record For Highest Year-End Gross (Soompi)", u:"https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history"}]},
 
-  {cat:"culture", date:"2026-07-23", econ:true, intl:true, pride:true,
-   title:"K뷰티 이끈 中企 수출, 상반기 사상 첫 600억달러 돌파…화장품 첫 1위",
-   desc:"중소벤처기업부에 따르면 올해 상반기 중소기업 수출액은 640억달러로 전년 대비 11.6% 늘어 상반기 기준 처음으로 600억달러를 넘었다(종전 최고 2022년 591억달러). 화장품 수출은 50억7000만달러로 30.7% 증가하며 중소기업 수출 품목 1위에 처음 올랐고, 온라인 화장품 수출은 85.3% 급증했다.",
-   src:"머니투데이", url:"https://www.mt.co.kr/economy/2026/07/23/2026072315350549343",
-   yt:3, ytnote:"대기업 아닌 중소 화장품 브랜드가 수출 1위 품목을 만든 방법",
-   videos:[], related:[]},
+  {cat:"culture", date:"2026-05-22", econ:true, intl:true, pride:true,
+   title:"K-뷰티 훨훨…美 제치고 세계 2위 화장품 수출국 등극",
+   desc:"한국 화장품이 지난해 수출 114억달러로 역대 최대를 기록하며 미국(108억달러)을 제치고 프랑스(243억달러)에 이어 세계 2위 화장품 수출국에 올랐다. 화장품 무역흑자도 처음으로 100억달러를 넘었다. 중국 의존에서 벗어나 미국·유럽·중동으로 시장을 넓혔고, 인디 브랜드와 기능성 제품이 성장을 이끌었다. 올해 상반기 화장품 수출도 70억달러로 상반기 기준 역대 최대를 이어갔다.",
+   src:"뉴시스", url:"https://www.newsis.com/view/NISX20260522_0003640574",
+   yt:3, ytnote:"화장품 종주국 프랑스 바로 뒤 — 미국까지 제친 K-뷰티의 숫자들",
+   videos:[],
+   related:[{t:"K-뷰티, 美 제치고 세계 2위 수출국 도약…무역흑자 첫 100억달러 돌파 (SBS Biz)", u:"https://biz.sbs.co.kr/amp/article/20000312118"},
+            {t:"K-Beauty Overtakes US to Become World's No. 2 Cosmetics Exporter (서울경제 영문)", u:"https://en.sedaily.com/news/2026/05/25/k-beauty-overtakes-us-to-become-worlds-no-2-cosmetics"}]},
 
   {cat:"sports", date:"2002-06-22", classic:true, econ:false, intl:false, pride:true, title:"2002 한일월드컵, 스페인 꺾고 아시아 최초 4강…'4강 신화'가 시작된 날",
    desc:"2002년 6월 22일 광주에서 열린 한일월드컵 8강전에서 한국이 스페인과 120분 혈투 끝에 승부차기 5-3으로 승리하며 아시아 국가 최초로 월드컵 4강에 올랐다. 이운재의 선방과 홍명보의 마지막 킥이 역사를 만들었고, 전국 거리에는 수백만 명의 붉은 물결이 쏟아졌다. 1954년 첫 출전 이후 48년 만에 본선 첫 승(폴란드전)을 거둔 대회이기도 하다.",
